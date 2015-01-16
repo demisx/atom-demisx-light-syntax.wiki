@@ -19,7 +19,7 @@ $ git commit -m '[commit_message]'
 $ apm publish minor # [major, minor, patch]
 ```
 
-1 If you need to **unpublish** a package
+1. If you need to **unpublish** a package
   ```bash
 apm unpublish [package_name]
 ```
