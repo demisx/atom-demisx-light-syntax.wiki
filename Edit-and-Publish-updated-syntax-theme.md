@@ -1,5 +1,5 @@
 1. Make updates to the theme 
-```bash
+   ```bash
 $ cd ~/.atom
 $ atom -d
 ---
@@ -8,18 +8,18 @@ The theme is in /packages/demisx-light-syntax/ directory
 
 1. Copy updated files to `~/atom-demisx-light-syntax/`
 1. Commit updated version
-```bash
+   ```bash
 $ cd ~/github/atom-demisx-light-syntax
 $ git add .
 $ git commit -m '[commit_message]'
 ```
 
 1. Bump the version and publish updated theme on Atom repo and GitHub
-```bash
+  ```bash
 $ apm publish minor # [major, minor, patch]
 ```
 
 1 If you need to **unpublish** a package
-```bash
+  ```bash
 apm unpublish [package_name]
 ```
