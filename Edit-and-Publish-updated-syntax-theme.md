@@ -1,7 +1,9 @@
 1. Make updates to the theme 
 ```bash
-$ cd ~/.atom/packages/demisx-light-syntax
-$ atom --dev
+$ cd ~/.atom
+$ atom -d
+---
+The theme is in /packages/demisx-light-syntax/ directory
 ```
 
 1. Copy updated files to `~/atom-demisx-light-syntax/`
