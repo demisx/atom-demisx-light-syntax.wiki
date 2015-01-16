@@ -1,12 +1,17 @@
-Make updates to the theme and commit changes
+1. Make updates to the theme 
 ```bash
-$ cd .atom/packages/demisx-light-syntax
-$ git add .
-$ git commit -m '[commit_message]'
-$ git push origin
+$ cd ~/.atom/packages/demisx-light-syntax
+$ atom --dev
 ```
 
-Bump the version and publish update theme on Atom repo
+1. Copy updated files to `~/atom-demisx-light-syntax/`
+1. Commit updated version
+```bash
+$ git add .
+$ git commit -m '[commit_message]'
+```
+
+Bump the version and publish updated theme on Atom repo and GitHub
 ```bash
 $ apm publish minor # [major, minor, patch]
 ```
